@@ -1,27 +1,4 @@
-# تثبيت المكتبات المطلوبة
-!pip install PyGithub
-
-from github import Github
-import os
-import getpass
-import random
-
-# ------------- إعداد البيانات -------------
-print("🔐 يرجى إدخال مفتاح GitHub الشخصي الخاص بك:")
-TOKEN = getpass.getpass("المفتاح: ")  # سيتم إدخال المفتاح بشكل آمن
-
-USERNAME = "mossa1992"  # اسم المستخدم في GitHub
-REPO_NAME = "my-site"   # اسم المستودع
-LOCAL_FOLDER = "/content/project"  # مجلد المشروع
-
-# رابط GitHub Pages النهائي
-GITHUB_PAGES_URL = f"https://{USERNAME}.github.io/{REPO_NAME}/"
-
-# ------------- إنشاء مجلد المشروع -------------
-os.makedirs(LOCAL_FOLDER, exist_ok=True)
-
-# محتوى محسّن مع روابط ربح حقيقية
-index_html = """<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
@@ -864,23 +841,3 @@ index_html = """<!DOCTYPE html>
     </script>
 </body>
 </html>
-"""
-
-# حفظ الملف
-with open(os.path.join(LOCAL_FOLDER, "index.html"), "w", encoding="utf-8") as f:
-    f.write(index_html)
-
-print("✅ تم إنشاء الموقع بنجاح مع روابط ربح حقيقية!")
-print(f"📍 موقع الملف: {os.path.join(LOCAL_FOLDER, 'index.html')}")
-print(f"🌐 رابط GitHub Pages: {GITHUB_PAGES_URL}")
-print("\n🎯 المنصات المضافة (روابط حقيقية):")
-print("1. Fiverr - العمل الحر")
-print("2. Upwork - العمل الحر")
-print("3. Amazon Associates - التسويق بالعمولة")
-print("4. ClickBank - التسويق بالعمولة")
-print("5. Swagbucks - استطلاعات ومهام")
-print("6. YouTube - صناعة المحتوى")
-print("7. Etsy - بيع المنتجات")
-print("8. UserTesting - اختبار المواقع")
-print("9. خمسات - منصة عربية")
-print("10. مستقل - منصة عربية")
